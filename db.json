@@ -1,0 +1,263 @@
+{
+  "contatos": [
+    {
+      "id": 1,
+      "nome": "Ana Oliveira Dias",
+      "celular": "11 9 7171-6464",
+      "foto": "https://img.freepik.com/psd-gratuitas/renderizacao-3d-do-estilo-de-cabelo-para-o-design-do-avatar_23-2151869121.jpg",
+      "email": "ana@gmail.com",
+      "endereco": "Av. São Joaquim, 234",
+      "cidade": "Sorocaba"
+    },
+    {
+      "id": 2,
+      "nome": "Igor da Silva",
+      "celular": "11 9 1112-3333",
+      "foto": "https://img.freepik.com/psd-gratuitas/ilustracao-3d-de-avatar-ou-perfil-humano_23-2150671122.jpg",
+      "email": "igor@gmail.com",
+      "endereco": "Rua dos padres, 555",
+      "cidade": "Osasco"
+    }
+  ],
+  "funcionarios": [
+    {
+      "id": 1,
+      "nome": "Luiz Fernando",
+      "cargo": "Desenvolvedor",
+      "senha": "12341234"
+    },
+    {
+      "id": 2,
+      "nome": "Maria Clara",
+      "cargo": "Designer",
+      "senha": "43214321"
+    }
+  ],
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Pizza de Peperroni",
+      "foto": "https://res.cloudinary.com/zr2kvsl6/image/upload/f_auto/q_auto/upoecmvvtnsqyiynkb89",
+      "preco": 39.99,
+      "valor": "Peperroni"
+    },
+    {
+      "id": 2,
+      "nome": "Pizza de Peperroni (Brotinho)",
+      "foto": "https://res.cloudinary.com/zr2kvsl6/image/upload/f_auto/q_auto/levcxdia7daqexzip1lx",
+      "preco": 12.99,
+      "valor": "Peperroni"
+    },
+    {
+      "id": 3,
+      "nome": "Esfira de Peperroni",
+      "foto": "https://res.cloudinary.com/zr2kvsl6/image/upload/f_auto/q_auto/oqoejnb7dfrd9z5ylkqh", 
+      "preco": 9.99,
+      "valor": "Peperroni"
+    },
+    {
+      "id": 4,
+      "foto": "https://res.cloudinary.com/zr2kvsl6/image/upload/f_auto/q_auto/i1zbaud5vjhhobwj0ecj",
+      "nome": "Pizza de Calabresa",
+      "preco": 39.99,
+      "valor": "Calabresa"
+    },
+    {
+      "id": 5,
+      "nome": "Pizza de Calabresa (Brotinho)",
+      "foto": "https://res.cloudinary.com/zr2kvsl6/image/upload/f_auto/q_auto/gbexve10qy3r4kjcnfuw",
+      "preco": 12.99,
+      "valor": "Calabresa"
+    },
+    {
+      "id": 6,
+      "nome": "Esfira de Calabresa",
+      "foto": "https://res.cloudinary.com/zr2kvsl6/image/upload/f_auto/q_auto/wnih9rtttcfvzpq2zyd2",
+      "preco": 9.99,
+      "valor": "Calabresa"
+    },
+    {
+      "id": 7,
+      "nome": "Esfira de Carne",
+      "foto": "https://res.cloudinary.com/zr2kvsl6/image/upload/f_auto/q_auto/ryohbyxvcmpt3ifw1pzk",
+      "preco": 9.99,
+      "valor": "Carne"
+    },
+    {
+      "id": 8,
+      "nome": "Pizza de Frango com Catupiri",
+      "foto": "https://res.cloudinary.com/zr2kvsl6/image/upload/f_auto/q_auto/gj6ihzvw28a4alkrsjj0",
+      "preco": 49.99,
+      "valor": "Frango com Catupiri"
+    },
+    {
+      "id": 9,
+      "nome": "Pizza de Frango com Catupiri (Brotinho)",
+      "foto": "https://res.cloudinary.com/zr2kvsl6/image/upload/f_auto/q_auto/jn7f6462xojmhkkiqjg5", 
+      "preco": 14.99,
+      "valor": "Frango com Catupiri"
+    },
+    {
+      "id": 10,
+      "nome": "Esfira de Frango com Catupiri",
+      "foto": "https://res.cloudinary.com/zr2kvsl6/image/upload/f_auto/q_auto/zyze3fyzavsdfdt3lhmb",
+      "preco": 10.99,
+      "valor": "Frango com Catupiri"
+    },
+    {
+      "id": 11,
+      "nome": "Pizza de 4 Queijos",
+      "foto": "https://res.cloudinary.com/zr2kvsl6/image/upload/f_auto/q_auto/cwlncoijkn91pomxucrk",
+      "preco": 39.99,
+      "valor": "4 Queijos"
+    },
+    {
+      "id": 12,
+      "nome": "Pizza de 4 Queijos (Brotinho)",
+      "foto": "https://res.cloudinary.com/zr2kvsl6/image/upload/f_auto/q_auto/l7vjx76woletkal77xbr",  
+      "preco": 12.99,
+      "valor": "4 Queijos"
+    },
+    {
+      "id": 13,
+      "nome": "Esfira 4 Queijos",
+      "foto": "https://res.cloudinary.com/zr2kvsl6/image/upload/f_auto/q_auto/wvwqy3fmlrqsxe6uv6ka",
+      "preco": 9.99,
+      "valor": "4 Queijos"
+    },
+    {
+      "id": 14,
+      "nome": "Pizza de Camarão",
+      "foto": "https://res.cloudinary.com/zr2kvsl6/image/upload/f_auto/q_auto/jp1epmui7ckfcprhnd0q",
+      "preco": 59.99,
+      "valor": "Camarão"
+    },
+    {
+      "id": 15,
+      "nome": "Pizza de Camarão (Brotinho)",
+      "foto": "https://res.cloudinary.com/zr2kvsl6/image/upload/f_auto/q_auto/bsqemoq7hgs8jkffwiij",
+      "preco": 15.99,
+      "valor": "Camarão"
+    },
+    {
+      "id": 16,
+      "nome": "Esfira de Camarão",
+      "foto": "https://res.cloudinary.com/zr2kvsl6/image/upload/f_auto/q_auto/bqq8uqcqac9jzkfljeff",
+      "preco": 11.99,
+      "valor": "Camarão"
+    },
+    {
+      "id": 17,
+      "nome": "Pizza Portuguesa",
+      "foto": "https://res.cloudinary.com/zr2kvsl6/image/upload/f_auto/q_auto/bbqi25fdflmynocrpghl",
+      "preco": 59.99,
+      "valor": "Portuguesa"
+    },
+    {
+      "id": 18,
+      "nome": "Pizza Portuguesa (Brotinho)",
+      "foto": "https://res.cloudinary.com/zr2kvsl6/image/upload/f_auto/q_auto/z011mc174lcfa3yym5l9", 
+      "preco": 15.99,
+      "valor": "Portuguesa"
+    }
+  ],
+  "pedidos": [
+    {
+      "id": 1,
+      "produtoId": 1,
+      "quantidade": 2
+    }
+  ],
+  "estoque": [
+    {
+      "id": 1,
+      "nome": "Molho de tomate",
+      "quantidade": 10
+    },
+    {
+      "id": 2,
+      "nome": "Queijo Mussarela",
+      "quantidade": 10
+    },
+    {
+      "id": 3,
+      "nome": "Queijo Parmesão",
+      "quantidade": 10
+    },
+    {
+      "id": 4,
+      "nome": "Queijo Gorgonzola",
+      "quantidade": 10
+    },
+    {
+      "id": 5,
+      "nome": "Queijo Provolone",
+      "quantidade": 10
+    },
+    {
+      "id": 6,
+      "nome": "Camarão",
+      "quantidade": 10
+    },
+    {
+      "id": 7,
+      "nome": "Ovos",
+      "quantidade": 10
+    },
+    {
+      "id": 8,
+      "nome": "Farinha",
+      "quantidade": 10
+    },
+    {
+      "id": 9,
+      "nome": "Pimentão",
+      "quantidade": 10
+    },
+    {
+      "id": 10,
+      "nome": "Peperroni",
+      "quantidade": 10
+    },
+    {
+      "id": 11,
+      "nome": "Calabresa",
+      "quantidade": 10
+    },
+    {
+      "id": 12,
+      "nome": "Frango",
+      "quantidade": 10
+    },
+    {
+      "id": 13,
+      "nome": "Catupiri",
+      "quantidade": 10
+    },
+    {
+      "id": 14,
+      "nome": "Cebola",
+      "quantidade": 10
+    },
+    {
+      "id": 15,
+      "nome": "Milho",
+      "quantidade": 10
+    },
+    {
+      "id": 16,
+      "nome": "Carne moida",
+      "quantidade": 10
+    },
+    {
+      "id": 17,
+      "nome": "Orégano",
+      "quantidade": 10
+    },
+    {
+      "id": 18,
+      "nome": "Manjericão",
+      "quantidade": 10
+    }
+]
+}
